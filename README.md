@@ -33,6 +33,7 @@ A curated list of free software (FOSS) resources around PDF files
     * [pdfplumber](https://github.com/jsvine/pdfplumber): Plumb a PDF for detailed information about each text character, rectangle, and line. Plus: Table extraction and visual debugging.
 * [Tabula](https://github.com/tabulapdf/tabula): an application for extracting tables
 * [camelot](https://github.com/camelot-dev/camelot): PDF Table Extraction
+* [pdf-to-csv-table-extractor](https://github.com/vitali84/pdf-to-csv-table-extactor): Python library and CLI for extracting tables from digital and scanned PDFs into CSV, Markdown, JSON, or DataFrames (OpenCV + RapidOCR, no Java/Ghostscript).
 * [xberg](https://github.com/xberg-io/xberg): a Rust-core document intelligence framework that extracts text, tables, metadata, and images from PDFs and 97+ formats, with optional Tesseract OCR and bindings for 11 languages.
 * [invoice2data](https://github.com/invoice-x/invoice2data): Swiss-army knife for structured data extraction from pdf documents.
 
