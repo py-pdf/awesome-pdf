@@ -37,7 +37,6 @@ A curated list of free software (FOSS) resources around PDF files
 * [invoice2data](https://github.com/invoice-x/invoice2data): Swiss-army knife for structured data extraction from pdf documents.
 * [Knovum](https://github.com/madebyzan/knovum): an MIT licensed desktop app that OCRs scanned PDFs on the machine and keeps the answer tied to the page it came from
 
-
 ## Generators
 
 Anything that can produce PDF files from scratch:
