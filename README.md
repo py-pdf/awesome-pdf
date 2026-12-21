@@ -47,6 +47,7 @@ Anything that can produce PDF files from scratch:
 * [react-pdf](https://github.com/diegomura/react-pdf): Create PDF files using React
 * [markdown-pdf](https://github.com/alanshaw/markdown-pdf): Markdown to PDF converter
 * [mpdf](https://github.com/mpdf/mpdf): PHP library generating PDF files from UTF-8 encoded HTML
+* [thermal-tattoo-stencil-pdf-calibrator](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator): Pure-JS MIT-licensed 72 pt/in physical-scale PDF-1.4 stencil generator & multi-page tiler for US Letter and A4 thermal printers
 
 ## Manipulators
 
