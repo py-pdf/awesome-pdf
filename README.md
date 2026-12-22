@@ -57,6 +57,7 @@ Anything that's used to edit an existing PDF file:
 
 ## File Analysis / Security
 
+* [formise-pdf-mcp](https://github.com/leonvarga-dev/formise-pdf-mcp): zero-dependency Node.js CLI and MCP server for offline PDF security analysis — detects Dynamic XFA ("Please wait...") locks, FlateDecode black-box redaction PII leaks, portal size limits, and strips active `/JavaScript` and `/OpenAction` triggers.
 * [Pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer): PDF analysis tool to visualize the internal data structure of a PDF in large and colorful diagrams as well as scanning the binary streams embedded in the PDF against a collection of malicious PDF specific YARA rules.
 * [Malicious PDF Generator](https://github.com/jonaslejon/malicious-pdf): generate a bunch of malicious pdf files with phone-home functionality
 * [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
