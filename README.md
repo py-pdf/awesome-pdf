@@ -60,7 +60,7 @@ Anything that's used to edit an existing PDF file:
 * [Pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer): PDF analysis tool to visualize the internal data structure of a PDF in large and colorful diagrams as well as scanning the binary streams embedded in the PDF against a collection of malicious PDF specific YARA rules.
 * [Malicious PDF Generator](https://github.com/jonaslejon/malicious-pdf): generate a bunch of malicious pdf files with phone-home functionality
 * [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
-
+* [KDP Pre-Flight Inspector](https://github.com/VelvetJourneys/kdp-preflight-inspector): zero-dependency single-file browser-local PDF pre-flight inspector (TrimBox/MediaBox geometry, embedded font streams, ObjStm, and print wrap checks with zero uploads)
 ## Multi-Purpose Libraries
 
 * [pdftk](https://www.pdflabs.com/tools/pdftk-server/): command-line tool for working with PDFs. It is commonly used for client-side scripting or server-side processing of PDFs.
