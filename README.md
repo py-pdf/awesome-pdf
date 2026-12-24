@@ -47,6 +47,7 @@ Anything that can produce PDF files from scratch:
 * [react-pdf](https://github.com/diegomura/react-pdf): Create PDF files using React
 * [markdown-pdf](https://github.com/alanshaw/markdown-pdf): Markdown to PDF converter
 * [mpdf](https://github.com/mpdf/mpdf): PHP library generating PDF files from UTF-8 encoded HTML
+* [avery-5160-qr-bin-labels](https://github.com/LiuZhiXiong/avery-5160-qr-bin-labels): MIT-licensed Node.js CLI and ESM library for generating millimeter-calibrated Avery 5160 (30-up) and 4x6 thermal QR label PDFs from CSV with X/Y print offset calibration
 
 ## Manipulators
 
