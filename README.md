@@ -60,6 +60,7 @@ Anything that's used to edit an existing PDF file:
 * [Pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer): PDF analysis tool to visualize the internal data structure of a PDF in large and colorful diagrams as well as scanning the binary streams embedded in the PDF against a collection of malicious PDF specific YARA rules.
 * [Malicious PDF Generator](https://github.com/jonaslejon/malicious-pdf): generate a bunch of malicious pdf files with phone-home functionality
 * [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
+* [xrechnung-cli](https://github.com/Liebreich-Software/xrechnung-cli): MIT-licensed, zero-dependency Node.js CLI for inspecting ZUGFeRD 2.3 / Factur-X PDF/A-3 invoice attachments and validating embedded EN 16931 / XRechnung 3.0.2 XML locally (SARIF/JUnit output, also via `brew install Liebreich-Software/tap/xrechnung-cli`)
 
 ## Multi-Purpose Libraries
 
