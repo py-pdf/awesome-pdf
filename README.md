@@ -25,6 +25,7 @@ A curated list of free software (FOSS) resources around PDF files
 * [vue-pdf](https://github.com/FranckFreiburger/vue-pdf): vue.js pdf viewer
 * [Librera FD](https://github.com/foobnix/LibreraReader): a document viewer for Android with customizable text-to-speech
 * [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer): a comprehensive Angular PDF viewer built on PDF.js with annotations, forms, signatures, search, and read-aloud
+* [juntak-bbox-viewer](https://github.com/juntak45/juntak-api-starter/tree/main/ui-kit): MIT-licensed, zero-dependency Vanilla JS and React SVG bounding-box citation viewer for rendered PDF page images with bidirectional cell highlighting, zoom, keyboard navigation, and review filtering
 
 ## Data Extraction
 
