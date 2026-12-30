@@ -57,6 +57,7 @@ Anything that's used to edit an existing PDF file:
 
 ## File Analysis / Security
 
+* [ada-title-ii-pdf-audit-cli](https://github.com/ww1049282751/ada-title-ii-pdf-audit-cli): Zero-dependency MIT CLI for auditing local PDF libraries for ADA Title II / WCAG 2.1 AA accessibility readiness (inspects `/StructTreeRoot` tag trees, `/Lang`, `/Title`, and scanned-image flags with CSV budget output; companion to [CivicReflow](https://civicreflow.crisplo.com/)).
 * [Pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer): PDF analysis tool to visualize the internal data structure of a PDF in large and colorful diagrams as well as scanning the binary streams embedded in the PDF against a collection of malicious PDF specific YARA rules.
 * [Malicious PDF Generator](https://github.com/jonaslejon/malicious-pdf): generate a bunch of malicious pdf files with phone-home functionality
 * [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
