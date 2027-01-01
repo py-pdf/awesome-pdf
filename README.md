@@ -59,7 +59,8 @@ Anything that's used to edit an existing PDF file:
 
 * [Pdfalyzer](https://github.com/michelcrypt4d4mus/pdfalyzer): PDF analysis tool to visualize the internal data structure of a PDF in large and colorful diagrams as well as scanning the binary streams embedded in the PDF against a collection of malicious PDF specific YARA rules.
 * [Malicious PDF Generator](https://github.com/jonaslejon/malicious-pdf): generate a bunch of malicious pdf files with phone-home functionality
-* [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
+* [pdfbox](https://pdfbox.apache.org/1.8/commandline.html): tool in java to browse internally a pdf. [Download](https://pdfbox.apache.org/download.cgi)
+* [CivicReflow](https://civicreflow.crisplo.com/): free, zero-upload browser-local PDF accessibility structure triage workbench (checks tags, metadata, and layout complexity) alongside its MIT-licensed CLI [ada-title-ii-pdf-audit-cli](https://github.com/ww1049282751/ada-title-ii-pdf-audit-cli) and use as `pdfbox-app-x.y.z.jar debug pdf_file`
 
 ## Multi-Purpose Libraries
 
